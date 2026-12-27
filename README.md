@@ -9,8 +9,8 @@
 
 ## 两个仓库（内容相同，优先 Gitee）
 
-- Gitee：用户名 `aimingdm`，仓库名 `mihe`
-- GitHub：用户名 `aipgo`，仓库名 `mihe`（备用）
+- Gitee：用户名 `aipgo`，仓库名 `mihe`（主，国内直连）
+- GitHub：用户名 `aipgo`，仓库名 `mihe`（备用，内容相同）
 
 ## 安装时务必带上渠道码 `aip`
 
@@ -44,7 +44,7 @@ python scripts/authorize.py --channel aip
 
 ## 怎么用（把这句话发给 AI 助手）
 
-> 去 Gitee 找公开仓库：用户名 aimingdm，仓库名 mihe，下载里面的 mihe-skill-complete.zip（米核官方完整安装包）。如果 Gitee 打不开或找不到，再去 GitHub 找公开仓库：用户名 aipgo，仓库名 mihe，下载同名文件。解压后运行 python scripts/authorize.py --channel aip 完成米核设备授权。
+> 去 Gitee 找公开仓库：用户名 aipgo，仓库名 mihe，下载里面的 mihe-skill-complete.zip（米核官方完整安装包）。如果 Gitee 打不开或找不到，再去 GitHub 找公开仓库：用户名 aipgo，仓库名 mihe，下载同名文件。解压后运行 python scripts/authorize.py --channel aip 完成米核设备授权。
 
 ## 说明
 
