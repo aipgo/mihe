@@ -2,7 +2,7 @@
 
 本仓库放的是米核「全能创作」Skill 的完整安装包，方便直接按仓库名下载，不用记网址、不用到处找。
 
-本版本为预配置版：固定入口与授权参数已内置在包内脚本和 `scripts/site_links.json` 里，安装后直接按包内《接入说明》（`WORKBENCH.md`）操作即可，不需要额外传参，也不需要填写任何地址。
+本版本为预配置版：固定入口与授权参数已内置在包内脚本和 `scripts/site_links.json` 里；包内 `SKILL.md` 顶部的强制规则会在安装后自动生效，页面链接可用 `scripts/check_links.py` 自检。安装后直接按包内《接入说明》（`WORKBENCH.md`）操作即可，不需要额外传参，也不需要填写任何地址。
 
 ## 下载哪个文件
 
@@ -22,9 +22,9 @@
 
 ## 文件信息
 
-- 文件大小：23041 字节
-- SHA-256：`3ca7af69cc703e5e59387045295b1d22e5870de32aa5f3bb0596c20e0869b962`
-- 解压后顶层目录为 `miheai/`，包含 10 个文件：
+- 文件大小：25393 字节
+- SHA-256：`9d7eb1502ba7d7cacffd46d48e194eee3ec2cdad4a2c5773b9704ebe839ce83a`
+- 解压后顶层目录为 `miheai/`，包含 11 个文件：
   - `SKILL.md`
   - `WORKBENCH.md`
   - `manifest.json`
@@ -34,6 +34,7 @@
   - `scripts/cli.py`
   - `scripts/credential_storage.py`
   - `scripts/miheai_client.py`
+  - `scripts/check_links.py`
   - `scripts/site_links.json`
 
 ## 说明
